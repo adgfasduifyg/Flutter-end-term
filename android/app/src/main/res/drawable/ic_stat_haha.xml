@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Small icon of message and background notifications.
+     Generated from the Haha logo geometry: bubble with the "h" cut out
+     (evenOdd), plus the tail. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M10,3.15L14,3.15A8,8 0 0 1 22,11.15A8,8 0 0 1 14,19.15L10,19.15A8,8 0 0 1 2,11.15A8,8 0 0 1 10,3.15ZM11.006 11.002V14.072H9.582V7.001H10.977V9.782Q11.21 9.264 11.608 8.982Q12.007 8.7 12.596 8.7Q13.421 8.7 13.922 9.231Q14.423 9.763 14.423 10.698V14.072H12.994V10.945Q12.994 10.451 12.74 10.171Q12.486 9.891 12.036 9.891Q11.58 9.891 11.293 10.183Q11.006 10.475 11.006 11.002Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M8.301,16.667L9.503,17.869A0.85,0.85 0 0 1 9.503,19.071L8.301,20.273A0.85,0.85 0 0 1 7.099,20.273L5.897,19.071A0.85,0.85 0 0 1 5.897,17.869L7.099,16.667A0.85,0.85 0 0 1 8.301,16.667Z" />
+</vector>

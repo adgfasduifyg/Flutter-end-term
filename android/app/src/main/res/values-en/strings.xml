@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 26/11/2026: English texts before the app first runs (Dart then sends the
+     texts of the language chosen in the app, see MessageNotifications.text). -->
+<resources>
+    <string name="channel_messages_name">Messages</string>
+    <string name="channel_messages_description">Notifications for new messages</string>
+    <string name="channel_keep_alive_name">Background</string>
+    <string name="channel_keep_alive_description">Keeps the connection to receive messages when the app is closed</string>
+    <string name="keep_alive_text">Haha is running in the background to receive messages</string>
+    <string name="notification_public_title">Haha</string>
+    <string name="notification_public_text">You have a new message</string>
+</resources>

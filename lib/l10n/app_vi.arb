@@ -1,0 +1,1716 @@
+{
+  "@@locale": "vi",
+  "hahaCouldNotStart": "Không khởi động được Haha",
+  "allDataWasDeletedANew": "Đã xoá toàn bộ dữ liệu. Haha đã trở về như mới cài đặt.",
+  "wipeNotCompleteSomeDataMay": "Xoá chưa hoàn tất, một số dữ liệu có thể còn. Chạm logo 3 lần để thử lại.",
+  "deleteAllData": "Xoá toàn bộ dữ liệu?",
+  "yourIdentityKeysMessagesAndFiles": "Danh tính, khoá, tin nhắn, file và mọi cài đặt (ngôn ngữ, màu giao diện, biểu tượng, khoá ứng dụng) trên điện thoại này sẽ bị xoá. Haha trở về như mới cài đặt. Không thể hoàn tác.",
+  "cancel": "Huỷ",
+  "delete": "Xoá",
+  "yesterday": "Hôm qua",
+  "today": "Hôm nay",
+  "text": "{day} tháng {month}",
+  "@text": {
+    "placeholders": {
+      "day": {
+        "type": "Object"
+      },
+      "month": {
+        "type": "Object"
+      }
+    }
+  },
+  "leaveGroup": "Rời nhóm \"{name}\"?",
+  "@leaveGroup": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "membersWillSeeThatYouLeft": "Các thành viên sẽ thấy bạn đã rời nhóm. Tin nhắn của nhóm trên máy này sẽ bị xoá. Muốn vào lại, bạn cần khoá nhóm mới và được chủ nhóm duyệt.",
+  "leaveGroup2": "Rời nhóm",
+  "deleteChannel": "Xoá kênh \"{name}\"?",
+  "@deleteChannel": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "theChannelSPostingKeyIs": "Khoá đăng bài của kênh chỉ có trên máy này: sau khi xoá, không ai đăng bài lên kênh được nữa. Các bài đã đăng vẫn công khai trên relay.",
+  "deleteChannel2": "Xoá kênh",
+  "unfollowChannel": "Bỏ theo dõi kênh \"{name}\"?",
+  "@unfollowChannel": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "theChannelSPostsWillBe": "Bài đăng của kênh sẽ bị xoá khỏi máy này. Bạn có thể theo dõi lại bằng mã kênh.",
+  "unfollow": "Bỏ theo dõi",
+  "couldNotDecryptThisMessage": "[Không giải mã được tin nhắn]",
+  "invalidPublicKey": "Khoá công khai không hợp lệ",
+  "you": "Bạn",
+  "originalIcon": "Biểu tượng gốc",
+  "looksLikeANotesApp": "Trông như ứng dụng ghi chú",
+  "looksLikeAWeatherApp": "Trông như ứng dụng thời tiết",
+  "looksLikeACalendarApp": "Trông như ứng dụng lịch",
+  "looksLikeAVoiceRecorderApp": "Trông như ứng dụng ghi âm",
+  "youConfirmedTheKey": "Bạn đã xác nhận khoá",
+  "confirmedYourKey": "Đã xác nhận khoá của bạn",
+  "youSentAFriendRequest": "Bạn đã gửi lời mời kết bạn",
+  "wantsToBeYourFriend": "Muốn kết bạn với bạn",
+  "youAcceptedTheFriendRequest": "Bạn đã đồng ý kết bạn",
+  "acceptedTheFriendRequest": "Đã đồng ý kết bạn",
+  "youDeclinedTheFriendRequest": "Bạn đã từ chối lời mời kết bạn",
+  "declinedTheFriendRequest": "Đã từ chối lời mời kết bạn",
+  "youRemovedThisFriend": "Bạn đã huỷ kết bạn",
+  "removedYouAsAFriend": "Đã huỷ kết bạn",
+  "youWithdrewTheFriendRequest": "Bạn đã rút lại lời mời kết bạn",
+  "withdrewTheFriendRequest": "Đã rút lại lời mời kết bạn",
+  "youConfirmedSKey": "Bạn đã xác nhận khoá của {peerName}",
+  "@youConfirmedSKey": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      }
+    }
+  },
+  "confirmedYourKey2": "{peerName} đã xác nhận khoá của bạn",
+  "@confirmedYourKey2": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      }
+    }
+  },
+  "youSentAFriendRequestTo": "Bạn đã gửi lời mời kết bạn tới {peerName}",
+  "@youSentAFriendRequestTo": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      }
+    }
+  },
+  "wantsToBeYourFriend2": "{peerName} muốn kết bạn với bạn",
+  "@wantsToBeYourFriend2": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      }
+    }
+  },
+  "youAndAreNowFriendsAnd": "Bạn và {peerName} đã là bạn bè, gửi file cho nhau được",
+  "@youAndAreNowFriendsAnd": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      }
+    }
+  },
+  "acceptedYourFriendRequestYouCan": "{peerName} đã đồng ý kết bạn, hai bạn gửi file cho nhau được",
+  "@acceptedYourFriendRequestYouCan": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      }
+    }
+  },
+  "youDeclinedSFriendRequest": "Bạn đã từ chối lời mời kết bạn của {peerName}",
+  "@youDeclinedSFriendRequest": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      }
+    }
+  },
+  "declinedTheFriendRequest2": "{peerName} đã từ chối lời mời kết bạn",
+  "@declinedTheFriendRequest2": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      }
+    }
+  },
+  "youRemovedAsAFriend": "Bạn đã huỷ kết bạn với {peerName}",
+  "@youRemovedAsAFriend": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      }
+    }
+  },
+  "removedYouAsAFriend2": "{peerName} đã huỷ kết bạn",
+  "@removedYouAsAFriend2": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      }
+    }
+  },
+  "withdrewTheFriendRequest2": "{peerName} đã rút lại lời mời kết bạn",
+  "@withdrewTheFriendRequest2": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      }
+    }
+  },
+  "fileTooLarge": "File quá lớn so với bộ nhớ còn trống.",
+  "invalidFileInformation": "Thông tin file không hợp lệ",
+  "couldNotConnectToThisRelay": "Không kết nối được tới relay này (sai địa chỉ, relay đang tắt hoặc mạng chặn). Haha chỉ thêm relay đã kết nối thử thành công.",
+  "thisPhoneCannotChangeTheIcon": "Máy này không đổi được biểu tượng.",
+  "publicKeyCopied": "Đã sao chép khoá công khai",
+  "account": "Tài khoản",
+  "anonymousNoSignUp": "Ẩn danh · không cần đăng ký",
+  "nickname": "BIỆT DANH",
+  "changeNickname": "Đổi biệt danh",
+  "yourNicknameIsShownToOthers": "Biệt danh hiển thị với người khác. Bạn có thể đổi bất cứ lúc nào.",
+  "publicKey": "KHOÁ CÔNG KHAI",
+  "publicKey2": "Khoá công khai {npub}",
+  "@publicKey2": {
+    "placeholders": {
+      "npub": {
+        "type": "Object"
+      }
+    }
+  },
+  "copyPublicKey": "Sao chép khoá công khai",
+  "thisKeyIsYourIdentityNo": "Khoá này là danh tính của bạn, không cần tài khoản. Gửi nó cho bạn bè để họ nhắn tin cho bạn.",
+  "myQrCode": "Mã QR của tôi",
+  "scanQrCode": "Quét mã QR",
+  "back": "Quay lại",
+  "comingSoon": "Sắp có",
+  "leaveEmptyToUseTheDefault": "Để trống để dùng tên mặc định {defaultName}.",
+  "@leaveEmptyToUseTheDefault": {
+    "placeholders": {
+      "defaultName": {
+        "type": "Object"
+      }
+    }
+  },
+  "save": "Lưu",
+  "couldNotLoadTheChatList": "Không tải được danh sách đoạn chat.",
+  "noChatsFound": "Không tìm thấy đoạn chat nào.",
+  "chats": "Đoạn chat",
+  "connecting": "Đang kết nối…",
+  "search": "Tìm kiếm",
+  "clearSearch": "Xoá tìm kiếm",
+  "newText": "Tạo mới",
+  "noChatsYet": "Chưa có đoạn chat nào",
+  "pasteThePublicKeyNpubOf": "Dán khoá công khai (npub) của người bạn muốn nhắn để bắt đầu một đoạn chat riêng tư.",
+  "startANewChat": "Bắt đầu đoạn chat mới",
+  "close": "Đóng",
+  "newMessage": "Tin nhắn mới",
+  "pasteTheOtherPersonSPublic": "Dán khoá công khai (npub) của người kia",
+  "newGroup": "Nhóm mới",
+  "nameTheGroupAndAddMembers": "Đặt tên nhóm và thêm thành viên",
+  "joinWithAGroupKey": "Tham gia bằng khoá nhóm",
+  "enterTheKeyOrScanThe": "Nhập khoá hoặc quét mã QR khoá nhóm",
+  "newChannel": "Kênh mới",
+  "createYourOwnChannel": "Tạo kênh của bạn",
+  "followAChannel": "Theo dõi kênh",
+  "scanAChannelQrCodeTo": "Quét mã QR kênh để luôn nhận tin mới",
+  "pasteThePublicKeyOfThe": "Hãy dán khoá công khai của người bạn muốn nhắn.",
+  "invalidPublicKeyCheckTheNpub": "Khoá công khai không hợp lệ. Hãy kiểm tra lại npub bạn được gửi.",
+  "thisIsYourOwnPublicKey": "Đây là khoá công khai của chính bạn.",
+  "theClipboardIsEmpty": "Bộ nhớ tạm đang trống.",
+  "couldNotCreateTheChatPlease": "Không tạo được đoạn chat. Vui lòng thử lại.",
+  "startChatting": "Bắt đầu trò chuyện",
+  "publicKey3": "Khoá công khai",
+  "pasteThePublicKeyNpubThe": "Dán khoá công khai (npub) mà người kia gửi cho bạn. Cũng nhận nprofile, liên kết nostr: hoặc khoá hex.",
+  "pasteFromClipboard": "Dán từ bộ nhớ tạm",
+  "nicknameOptional": "Tên gợi nhớ (tuỳ chọn)",
+  "onlySavedOnThisPhoneThe": "Chỉ lưu trên điện thoại này, người kia không thấy.",
+  "paste": "Dán",
+  "exampleMinh": "Ví dụ: Minh",
+  "block": "Chặn {displayName}?",
+  "@block": {
+    "placeholders": {
+      "displayName": {
+        "type": "Object"
+      }
+    }
+  },
+  "unblock": "Bỏ chặn {displayName}?",
+  "@unblock": {
+    "placeholders": {
+      "displayName": {
+        "type": "Object"
+      }
+    }
+  },
+  "hahaWillIgnoreEveryMessageFile": "Haha sẽ bỏ qua mọi tin nhắn, file và lời mời của người này, kể cả khi bạn xoá đoạn chat. Họ không được báo.",
+  "youWillGetMessagesFilesAnd": "Bạn sẽ nhận lại tin nhắn, file và lời mời của người này.",
+  "block2": "Chặn",
+  "unblock2": "Bỏ chặn",
+  "deleteChat": "Xoá đoạn chat?",
+  "allMessagesWithWillBeDeleted": "Toàn bộ tin nhắn với {displayName} sẽ bị xoá khỏi điện thoại này. Không thể hoàn tác.",
+  "@allMessagesWithWillBeDeleted": {
+    "placeholders": {
+      "displayName": {
+        "type": "Object"
+      }
+    }
+  },
+  "thatDidNotWorkPleaseTry": "Không thực hiện được. Vui lòng thử lại.",
+  "deleteChannelFromPhone": "Xoá kênh khỏi máy",
+  "unfollowChannel2": "Bỏ theo dõi kênh",
+  "deleteChat2": "Xoá đoạn chat",
+  "removeFromFavorites": "Bỏ khỏi yêu thích",
+  "addToFavorites": "Thêm vào yêu thích",
+  "blocked": "Đã chặn",
+  "noMessagesYet": "Chưa có tin nhắn",
+  "unreadMessages": "{count} tin nhắn chưa đọc",
+  "@unreadMessages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "comingSoon2": "{title}, sắp có",
+  "@comingSoon2": {
+    "placeholders": {
+      "title": {
+        "type": "Object"
+      }
+    }
+  },
+  "sending": "Đang gửi",
+  "sent": "Đã gửi",
+  "sendingFailed": "Gửi không thành công",
+  "favorite": "Yêu thích",
+  "block3": "Chặn {name}?",
+  "@block3": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "unblock3": "Bỏ chặn {name}?",
+  "@unblock3": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "youWillNoLongerGetMessages": "Bạn sẽ không nhận tin nhắn từ người này nữa. Người này không được thông báo.",
+  "youWillGetMessagesFromThis": "Bạn sẽ nhận lại tin nhắn từ người này.",
+  "removeAsAFriend": "Huỷ kết bạn với {name}?",
+  "@removeAsAFriend": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "youWillNoLongerBeAble": "Hai bạn sẽ không gửi file cho nhau được nữa (vẫn nhắn tin được). {name} sẽ được báo.",
+  "@youWillNoLongerBeAble": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "removeFriend": "Huỷ kết bạn",
+  "allMessagesWithWillBeDeleted2": "Toàn bộ tin nhắn với {displayName} sẽ bị xoá khỏi điện thoại này. {b}Không thể hoàn tác.",
+  "@allMessagesWithWillBeDeleted2": {
+    "placeholders": {
+      "displayName": {
+        "type": "Object"
+      },
+      "b": {
+        "type": "Object"
+      }
+    }
+  },
+  "couldNotDeleteTheChatPlease": "Không xoá được đoạn chat. Vui lòng thử lại.",
+  "addFriend": "Kết bạn",
+  "onlyFriendsCanSendEachOther": "Chỉ bạn bè mới gửi file cho nhau được. {name} cần đồng ý.",
+  "@onlyFriendsCanSendEachOther": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "friendRequestSent": "Đã gửi lời mời kết bạn",
+  "waitingForToAccept": "Chờ {name} đồng ý",
+  "@waitingForToAccept": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "withdrawRequest": "Rút lại lời mời",
+  "acceptFriendRequest": "Đồng ý kết bạn",
+  "wantsToBeFriendsToSend": "{name} muốn kết bạn để gửi file cho nhau",
+  "@wantsToBeFriendsToSend": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "decline": "Từ chối",
+  "friends": "Bạn bè",
+  "youCanSendFilesStraightTo": "Hai bạn gửi file thẳng cho nhau được",
+  "contactNotFound": "Không tìm thấy người liên hệ.",
+  "safetyNumber": "MÃ AN TOÀN",
+  "verified": "Đã xác minh",
+  "turnOnWhenThisNumberMatches": "Bật khi mã này trùng với mã trên máy của {name}. Người đó sẽ được báo.",
+  "@turnOnWhenThisNumberMatches": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "friends2": "BẠN BÈ",
+  "rename": "Đổi tên",
+  "unblock4": "Bỏ chặn {name}",
+  "@unblock4": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "block4": "Chặn {name}",
+  "@block4": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "copied": "Đã sao chép",
+  "notVerified": "Chưa xác minh",
+  "thisNameIsOnlySavedOn": "Tên này chỉ lưu trên điện thoại của bạn.",
+  "couldNotSendTheMessagePlease": "Không gửi được tin nhắn. Vui lòng thử lại.",
+  "couldNotResendPleaseTryAgain": "Không gửi lại được. Vui lòng thử lại.",
+  "messageCopied": "Đã sao chép tin nhắn",
+  "couldNotSendTheFilePlease": "Không gửi được file. Vui lòng thử lại.",
+  "couldNotSendTryAgainLater": "Không gửi được. Thử lại sau.",
+  "savedTo": "Đã lưu vào {location}",
+  "@savedTo": {
+    "placeholders": {
+      "location": {
+        "type": "Object"
+      }
+    }
+  },
+  "couldNotSaveTheFileTry": "Không lưu được file. Thử lại sau.",
+  "couldNotReceiveItAgainTry": "Không nhận lại được. Thử lại sau.",
+  "sendDirectlyWhileTorIsOn": "Gửi thẳng khi Tor đang bật?",
+  "receiveDirectlyWhileTorIsOn": "Nhận thẳng khi Tor đang bật?",
+  "messagesStillGoThroughTorBut": "Tin nhắn vẫn đi qua Tor, nhưng file đi thẳng giữa hai máy nên máy bên kia sẽ thấy địa chỉ IP của bạn. Nội dung file vẫn được mã hoá đầu cuối.",
+  "sendDirectlyAnyway": "Vẫn gửi thẳng",
+  "receiveDirectlyAnyway": "Vẫn nhận thẳng",
+  "couldNotConnectDirectlyTryAgain": "Không nối thẳng được. Thử lại sau.",
+  "couldNotCancelPleaseTryAgain": "Không huỷ được. Vui lòng thử lại.",
+  "resend": "Gửi lại",
+  "copy": "Sao chép",
+  "cancelSending": "Huỷ gửi",
+  "couldNotUnblockPleaseTryAgain": "Không bỏ chặn được. Vui lòng thử lại.",
+  "privateMessagesAreEndToEnd": "Tin nhắn riêng được mã hoá đầu cuối",
+  "sProfile": "Hồ sơ của {name}",
+  "@sProfile": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "contactInfo": "Thông tin người liên hệ",
+  "privateGroupMembers": "Nhóm riêng tư · {membersLength} thành viên",
+  "@privateGroupMembers": {
+    "placeholders": {
+      "membersLength": {
+        "type": "int"
+      }
+    }
+  },
+  "publicChannelYouAreTheOwner": "Kênh công khai · bạn là chủ kênh",
+  "publicChannel": "Kênh công khai",
+  "groupKey": "Khoá nhóm",
+  "channelQrCode": "Mã QR kênh",
+  "qrCodeAndKeyToInvite": "Mã QR và khoá để mời người khác",
+  "soOthersCanFollowTheChannel": "Để người khác theo dõi kênh",
+  "addMembers": "Thêm thành viên",
+  "members": "Thành viên · {membersLength}",
+  "@members": {
+    "placeholders": {
+      "membersLength": {
+        "type": "Object"
+      }
+    }
+  },
+  "groupCreator": "Người tạo nhóm",
+  "couldNotSendPleaseTryAgain": "Không gửi được. Vui lòng thử lại.",
+  "couldNotLeaveTheGroupPlease": "Không rời nhóm được. Vui lòng thử lại.",
+  "message": "Nhắn tin...",
+  "postToTheChannel": "Đăng bài lên kênh...",
+  "notSentTapToResend": "Chưa gửi được · Chạm để gửi lại",
+  "groupMembers": "Nhóm · {membersLength} thành viên",
+  "@groupMembers": {
+    "placeholders": {
+      "membersLength": {
+        "type": "int"
+      }
+    }
+  },
+  "publicChannelOnlyYouPost": "Kênh công khai · chỉ bạn đăng bài",
+  "groupInfo": "Thông tin nhóm",
+  "channelInfo": "Thông tin kênh",
+  "members2": "{membersLength} thành viên",
+  "@members2": {
+    "placeholders": {
+      "membersLength": {
+        "type": "int"
+      }
+    }
+  },
+  "thisGroupOrChannelIsNo": "Nhóm hoặc kênh này không còn trên máy.",
+  "sendFile": "Gửi file",
+  "send": "Gửi",
+  "youBlockedThisPerson": "Bạn đã chặn người này",
+  "file": "File {fileName}, {size}{status}",
+  "@file": {
+    "placeholders": {
+      "fileName": {
+        "type": "Object"
+      },
+      "size": {
+        "type": "Object"
+      },
+      "status": {
+        "type": "Object"
+      }
+    }
+  },
+  "saveFileToPhone": "Lưu file về máy",
+  "receiveAgain": "Nhận lại",
+  "pictureTapToViewFullScreen": "Ảnh {fileName}. Chạm để xem toàn màn hình",
+  "@pictureTapToViewFullScreen": {
+    "placeholders": {
+      "fileName": {
+        "type": "Object"
+      }
+    }
+  },
+  "cannotShowThisPicture": "Không hiện được ảnh này.",
+  "encrypting": "Đang mã hoá {f}",
+  "@encrypting": {
+    "placeholders": {
+      "f": {
+        "type": "Object"
+      }
+    }
+  },
+  "encrypting2": "Đang mã hoá",
+  "connectingDirectly": "Đang nối thẳng",
+  "sendingDirectly": "Đang gửi thẳng {f}",
+  "@sendingDirectly": {
+    "placeholders": {
+      "f": {
+        "type": "Object"
+      }
+    }
+  },
+  "receiving": "Đang nhận {f}",
+  "@receiving": {
+    "placeholders": {
+      "f": {
+        "type": "Object"
+      }
+    }
+  },
+  "checking": "Đang kiểm tra",
+  "saving": "Đang lưu {f}",
+  "@saving": {
+    "placeholders": {
+      "f": {
+        "type": "Object"
+      }
+    }
+  },
+  "torIsOnSendingDirectlyLets": "Tor đang bật: gửi thẳng sẽ cho máy người nhận thấy địa chỉ IP của bạn",
+  "torIsOnReceivingDirectlyLets": "Tor đang bật: nhận thẳng sẽ cho máy người gửi thấy địa chỉ IP của bạn",
+  "noDirectConnectionYetHahaWill": "Chưa nối thẳng được, Haha sẽ thử lại",
+  "interruptedHahaWillContinueSending": "Bị ngắt giữa chừng, Haha sẽ gửi tiếp",
+  "waitingToSend": "Đang chờ gửi",
+  "notSentYet": "Chưa gửi được",
+  "waitingForTheReceiverToOpen": "Chờ người nhận mở Haha",
+  "deliveredToTheReceiverSPhone": "Đã gửi tới máy người nhận",
+  "waitingForTheSenderSPhone": "Chờ máy người gửi mở Haha",
+  "receivingFailed": "Nhận không thành công",
+  "filesAreOnlyReceivedFromFriends": "Chỉ nhận file từ bạn bè",
+  "theFileHasExpired": "File đã hết hạn",
+  "theFileIsDamagedOrWas": "File bị lỗi hoặc đã bị thay đổi",
+  "hahaCannotOpenThisFile": "Haha không mở được file này",
+  "expiresAt": "Hết hạn lúc {when}",
+  "@expiresAt": {
+    "placeholders": {
+      "when": {
+        "type": "Object"
+      }
+    }
+  },
+  "expiredAt": "Đã hết hạn lúc {when}",
+  "@expiredAt": {
+    "placeholders": {
+      "when": {
+        "type": "Object"
+      }
+    }
+  },
+  "theFileIsRenamedToThe": "Tên file được đổi theo giờ chọn. File được mã hoá trên máy rồi đi thẳng sang máy người nhận khi hai bạn cùng mở Haha (kể cả chạy nền), không qua máy chủ nào. Máy giữ file chờ gửi tối đa 72 giờ.",
+  "fileTooLarge2": "File quá lớn",
+  "thisFileIsTooLargeTo": "File quá lớn so với bộ nhớ còn trống.",
+  "wantsToBeFriendsToSend2": "{peerName} muốn kết bạn để gửi file cho nhau",
+  "@wantsToBeFriendsToSend2": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      }
+    }
+  },
+  "accept": "Đồng ý",
+  "onlyFriendsCanSendEachOther2": "Chỉ bạn bè mới gửi file cho nhau được. Gửi lời mời kết bạn tới {peerName}? Khi {peerName2} đồng ý, hai bạn gửi file thẳng cho nhau được.",
+  "@onlyFriendsCanSendEachOther2": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      },
+      "peerName2": {
+        "type": "Object"
+      }
+    }
+  },
+  "sendFriendRequest": "Gửi lời mời kết bạn",
+  "sentYouAFriendRequestAccept": "{peerName} đã mời bạn kết bạn. Đồng ý để hai bạn gửi file thẳng cho nhau.",
+  "@sentYouAFriendRequestAccept": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      }
+    }
+  },
+  "youSentAFriendRequestWhen": "Bạn đã gửi lời mời kết bạn. Khi {peerName} đồng ý, hai bạn gửi file cho nhau được.",
+  "@youSentAFriendRequestWhen": {
+    "placeholders": {
+      "peerName": {
+        "type": "Object"
+      }
+    }
+  },
+  "filesGoToFriendsOnly": "Chỉ gửi file cho bạn bè",
+  "tapToResend": "Chạm để gửi lại",
+  "openSettingsAppsHaha": "Mở Cài đặt > Ứng dụng > Haha.",
+  "chooseBatteryOrBatterySaver": "Chọn Pin (hoặc Tiết kiệm pin).",
+  "chooseUnrestricted": "Chọn Không hạn chế.",
+  "turnOnAutoStartIfYour": "Bật Tự khởi chạy nếu máy có mục này.",
+  "guide": "Hướng dẫn",
+  "turnOffBatteryOptimization": "Tắt tối ưu hoá pin",
+  "somePhonesXiaomiOppoSamsungStill": "Một số máy (Xiaomi, OPPO, Samsung…) vẫn tắt Haha khi chạy nền. Làm theo các bước sau:",
+  "openBatterySettings": "Mở cài đặt pin",
+  "done": "Đã xong",
+  "permissionCheck": "Kiểm tra quyền",
+  "hahaSPermissions": "Quyền của Haha",
+  "turnHahaSPermissionsBackOn": "Bật lại quyền cho Haha",
+  "everyPermissionHahaNeedsIsOn": "Mọi quyền Haha cần đều đang bật. Tin nhắn sẽ đến ngay cả khi bạn đóng ứng dụng.",
+  "hahaChecksItsPermissionsAtEvery": "Haha kiểm tra quyền mỗi lần mở. Có quyền đã bị tắt nên tin nhắn có thể đến chậm.",
+  "internetConnection": "Kết nối Internet",
+  "notifications": "Thông báo",
+  "background": "Chạy nền",
+  "turnPermissionsBackOn": "Bật lại quyền",
+  "later": "Để sau",
+  "couldNotFinishPleaseTryAgain": "Chưa thể hoàn tất. Vui lòng thử lại.",
+  "step13": "Bước 1/3",
+  "wiFiAndMobileData": "Wi‑Fi và mạng di động",
+  "hahaSendsAndReceivesMessagesThrough": "Haha gửi và nhận tin nhắn qua các relay Nostr trên Internet, nên cần dùng Wi‑Fi hoặc mạng di động.",
+  "connectingToTheTorNetworkThe": "Đang kết nối mạng Tor… Lần đầu có thể mất vài phút.",
+  "couldNotConnectToTheTor": "Chưa kết nối được mạng Tor. Mạng bạn đang dùng có thể chặn Tor: hãy thử lại, hoặc tắt Tor để kết nối thẳng.",
+  "noInternetConnectionYetTurnOn": "Chưa kết nối được Internet. Hãy bật Wi‑Fi hoặc dữ liệu di động rồi thử lại.",
+  "tryAgain": "Thử lại",
+  "allowConnection": "Cho phép kết nối",
+  "step23": "Bước 2/3",
+  "getMessageNotifications": "Nhận thông báo tin nhắn",
+  "letHahaTellYouAboutNew": "Cho phép Haha báo cho bạn khi có tin nhắn mới, kể cả khi bạn không mở ứng dụng.",
+  "notificationsAreOn": "Đã bật thông báo.",
+  "notificationsAreNotOnYouCan": "Thông báo chưa được bật. Bạn có thể thử lại, hoặc bật sau trong Cài đặt.",
+  "continueText": "Tiếp tục",
+  "allowNotifications": "Cho phép thông báo",
+  "step33": "Bước 3/3",
+  "allowRunningInTheBackground": "Cho phép chạy nền",
+  "keepsTheRelayConnectionWhenYou": "Giữ kết nối với relay khi bạn thoát ứng dụng, để tin nhắn đến đúng lúc.",
+  "seeHowToTurnOffBattery": "Xem hướng dẫn tắt tối ưu pin",
+  "hahaMayRunInTheBackground": "Haha đã được phép chạy nền.",
+  "hahaMayNotRunInThe": "Haha chưa được phép chạy nền nên tin nhắn có thể đến chậm khi bạn thoát ứng dụng.",
+  "finish": "Hoàn tất",
+  "privateAnonymousMessagingNoSignUp": "Ứng dụng nhắn tin riêng tư, ẩn danh.\nKhông cần đăng ký, không cần số điện thoại.",
+  "fast": "Nhanh chóng",
+  "messagesArriveInstantlyThroughTheWorldwide": "Tin nhắn đến tức thì qua mạng lưới relay\nNostr khắp thế giới, không có máy chủ trung tâm.",
+  "n1Second": "< 1 giây",
+  "free": "Miễn phí",
+  "noAdsNoFeesHahaIs": "Không quảng cáo, không trả phí.\nHaha miễn phí cho tất cả mọi người.",
+  "n0": "0đ",
+  "secure": "Bảo mật",
+  "noPhoneNumberNoEmailOnly": "Không số điện thoại, không email. Chỉ bạn\nvà người nhận đọc được tin nhắn.",
+  "switchToLightTheme": "Chuyển sang giao diện sáng",
+  "switchToDarkTheme": "Chuyển sang giao diện tối",
+  "startMessaging": "Bắt đầu nhắn tin",
+  "connectThroughTheTorNetwork": "Kết nối qua mạng Tor",
+  "onlyMessagesGoThroughTorHides": "Chỉ tin nhắn đi qua Tor (ẩn IP, chậm hơn). Gửi file thẳng thì hỏi trước.",
+  "messageMeOnHahaOpenHaha": "Nhắn tin với mình trên Haha: mở Haha, chọn Quét mã QR và quét mã này.\nKhoá công khai của mình: {npub}",
+  "@messageMeOnHahaOpenHaha": {
+    "placeholders": {
+      "npub": {
+        "type": "Object"
+      }
+    }
+  },
+  "couldNotOpenTheShareSheet": "Không mở được bảng chia sẻ. Vui lòng thử lại.",
+  "pictureSavedTo": "Đã lưu ảnh vào {location}",
+  "@pictureSavedTo": {
+    "placeholders": {
+      "location": {
+        "type": "Object"
+      }
+    }
+  },
+  "notEnoughFreeSpaceToSave": "Không đủ chỗ trống để lưu ảnh.",
+  "couldNotSaveThePicturePlease": "Không lưu được ảnh. Vui lòng thử lại.",
+  "scanThisCodeToMessageYou": "Quét mã để nhắn tin với bạn",
+  "yourQrCode": "Mã QR của bạn",
+  "share": "Chia sẻ",
+  "savePicture": "Lưu ảnh",
+  "thisIsYourOwnQrCode": "Đây là mã QR của chính bạn.",
+  "thisIsNotAHahaQr": "Đây không phải mã QR của Haha.",
+  "myCode": "Mã của tôi",
+  "scanCode": "Quét mã",
+  "cannotReadThisPictureChooseAnother": "Không đọc được ảnh này. Hãy chọn ảnh khác.",
+  "noQrCodeFoundInThis": "Không tìm thấy mã QR trong ảnh này.",
+  "theQrCodeOnlyHoldsYour": "Mã QR chỉ chứa khoá công khai của bạn, không có tin nhắn hay dữ liệu cá nhân.",
+  "cannotOpenTheCameraYouCan": "Không mở được camera. Bạn vẫn có thể chọn ảnh mã QR từ thư viện.",
+  "hahaNeedsTheCameraToScan": "Haha cần quyền dùng camera để quét mã QR. Ảnh từ camera chỉ được đọc trên máy này.",
+  "allowCamera": "Cho phép camera",
+  "theCameraPermissionIsOffTurn": "Quyền camera đang bị tắt. Hãy bật Camera cho Haha trong Cài đặt.",
+  "openSettings": "Mở cài đặt",
+  "putTheOtherPersonSQr": "Đưa mã QR của người kia vào khung",
+  "pickAQrCodePictureFrom": "Chọn ảnh mã QR từ thư viện",
+  "openChat": "Mở đoạn chat",
+  "connect": "Kết nối",
+  "confirmKey": "Xác nhận khoá",
+  "youAreBlockingUnblockThemIn": "Bạn đang chặn {name}. Bỏ chặn trong hồ sơ của họ để nhắn tin.",
+  "@youAreBlockingUnblockThemIn": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "youConfirmedSKeyBefore": "Bạn đã xác nhận khoá của {name} trước đây.",
+  "@youConfirmedSKeyBefore": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "hahaWillOpenAChatWith": "Haha sẽ mở đoạn chat với người này và báo cho họ biết bạn đã xác nhận khoá của họ.",
+  "sKeyWillBeMarkedAs": "Khoá của {name} sẽ được đánh dấu đã xác minh, và {name2} sẽ được báo rằng bạn đã xác nhận khoá của họ.",
+  "@sKeyWillBeMarkedAs": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "name2": {
+        "type": "Object"
+      }
+    }
+  },
+  "couldNotConnectPleaseTryAgain": "Không kết nối được. Vui lòng thử lại.",
+  "thisPersonIsAlreadyInThe": "Người này đã ở trong nhóm.",
+  "groupKeySentToPeople": "Đã gửi khoá nhóm cho {added} người",
+  "@groupKeySentToPeople": {
+    "placeholders": {
+      "added": {
+        "type": "int"
+      }
+    }
+  },
+  "couldNotAddPleaseTryAgain": "Không thêm được. Vui lòng thử lại.",
+  "newGroup2": "{groupName} · nhóm mới",
+  "@newGroup2": {
+    "placeholders": {
+      "groupName": {
+        "type": "Object"
+      }
+    }
+  },
+  "members3": "{m} · {membersLength} thành viên",
+  "@members3": {
+    "placeholders": {
+      "m": {
+        "type": "Object"
+      },
+      "membersLength": {
+        "type": "int"
+      }
+    }
+  },
+  "selectPeople": "Chọn {count} người",
+  "@selectPeople": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "addPeople": "Thêm {count} người",
+  "@addPeople": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "pasteAPublicKeyNpub1": "Dán khoá công khai (npub1...)",
+  "add": "Thêm",
+  "contacts": "Liên hệ",
+  "noPrivateChatsYetPasteThe": "Chưa có đoạn chat riêng nào. Dán khoá công khai của người bạn muốn thêm, hoặc gửi khoá nhóm cho họ sau khi tạo.",
+  "alreadyInTheGroup": "Đã ở trong nhóm",
+  "selected": "Đã chọn",
+  "notSelected": "Chưa chọn",
+  "couldNotJoinTheGroupPlease": "Không tham gia được nhóm. Vui lòng thử lại.",
+  "couldNotFollowTheChannelPlease": "Không theo dõi được kênh. Vui lòng thử lại.",
+  "openGroup": "Mở nhóm",
+  "openChannel": "Mở kênh",
+  "follow": "Theo dõi",
+  "joinGroup": "Tham gia nhóm",
+  "channelCode": "Mã kênh",
+  "invalidGroupKeyCheckTheKey": "Khoá nhóm không hợp lệ. Hãy kiểm tra lại khoá bạn được gửi.",
+  "invalidChannelCodeCheckTheCode": "Mã kênh không hợp lệ. Hãy kiểm tra lại mã bạn được gửi.",
+  "enterTheGroupKeyYouWere": "Nhập khoá nhóm bạn được gửi, hoặc quét mã QR khoá nhóm.",
+  "pasteTheChannelCodeYouWere": "Dán mã kênh bạn được gửi, hoặc quét mã QR kênh.",
+  "preview": "Xem trước",
+  "lookingForTheGroupOnThe": "Đang tìm nhóm trên mạng Nostr…",
+  "lookingForTheChannelOnThe": "Đang tìm kênh trên mạng Nostr…",
+  "cannotCheckRightNowCheckYour": "Không kiểm tra được lúc này. Hãy kiểm tra kết nối mạng rồi thử lại.",
+  "group": "Nhóm",
+  "groupMembers2": "Nhóm · {count} thành viên",
+  "@groupMembers2": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "theKeyIsValidButNo": "Khoá hợp lệ nhưng chưa thấy thông tin nhóm trên relay. Bạn vẫn xin vào được: chủ nhóm duyệt xong bạn mới đọc được tin, tên nhóm sẽ cập nhật khi có tin mới.",
+  "theCodeIsValidButNo": "Mã hợp lệ nhưng chưa thấy thông tin kênh trên relay. Bạn vẫn theo dõi được; tên kênh sẽ cập nhật khi chủ kênh đăng bài.",
+  "youAreAlreadyInThisGroup": "Bạn đã ở trong nhóm này.",
+  "youAlreadyHaveThisChannel": "Bạn đã có kênh này.",
+  "groupMessagesAreEncryptedWithThe": "Tin nhóm được mã hoá bằng khoá nhóm",
+  "onlyTheChannelOwnerCanPost": "Chỉ chủ kênh được đăng bài",
+  "couldNotCreateTheGroupPlease": "Không tạo được nhóm. Vui lòng thử lại.",
+  "couldNotCreateTheChannelPlease": "Không tạo được kênh. Vui lòng thử lại.",
+  "createGroup": "Tạo nhóm",
+  "createChannel": "Tạo kênh",
+  "groupName": "Tên nhóm",
+  "channelName": "Tên kênh",
+  "exampleProjectTeam": "Ví dụ: Nhóm dự án",
+  "exampleTeamNews": "Ví dụ: Tin tức của nhóm",
+  "everyoneYouAddGetsTheGroup": "Mỗi người được thêm sẽ nhận khoá nhóm qua tin nhắn riêng đã mã hoá. Bạn cũng có thể gửi khoá nhóm cho người khác sau khi tạo.",
+  "description": "Mô tả",
+  "whatIsThisChannelAboutOptional": "Kênh này nói về điều gì? (tuỳ chọn)",
+  "aboutPublicChannels": "Kênh công khai",
+  "onlyYouCanPostToThis": "Chỉ bạn được đăng bài lên kênh này.",
+  "anyoneWithTheChannelQrCode": "Ai có mã QR kênh đều theo dõi và đọc được.",
+  "postsArePublicNotEncryptedLike": "Bài đăng là công khai, không mã hoá như tin nhắn riêng.",
+  "remove": "Bỏ {name}",
+  "@remove": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "groupKeyCopied": "Đã sao chép khoá nhóm",
+  "channelCodeCopied": "Đã sao chép mã kênh",
+  "hahaGroupKey": "Khoá nhóm Haha",
+  "hahaChannel": "Kênh Haha",
+  "joinTheGroupOnHahaOr": "Tham gia nhóm \"{roomName}\" trên Haha: {link}\nHoặc nhập khoá nhóm: {shareCode}",
+  "@joinTheGroupOnHahaOr": {
+    "placeholders": {
+      "roomName": {
+        "type": "Object"
+      },
+      "link": {
+        "type": "Object"
+      },
+      "shareCode": {
+        "type": "Object"
+      }
+    }
+  },
+  "followTheChannelOnHahaChannel": "Theo dõi kênh \"{roomName}\" trên Haha: {link}\nMã kênh: {shareCode}",
+  "@followTheChannelOnHahaChannel": {
+    "placeholders": {
+      "roomName": {
+        "type": "Object"
+      },
+      "link": {
+        "type": "Object"
+      },
+      "shareCode": {
+        "type": "Object"
+      }
+    }
+  },
+  "noAppToShareWithCopy": "Không có ứng dụng nào để chia sẻ. Hãy sao chép mã rồi gửi.",
+  "couldNotShareCopyTheCode": "Không chia sẻ được. Hãy sao chép mã rồi gửi.",
+  "shareKey": "Chia sẻ khoá",
+  "shareChannelCode": "Chia sẻ mã kênh",
+  "openGroup2": "Vào nhóm",
+  "openChannel2": "Vào kênh",
+  "groupKeyQrCode": "Mã QR khoá nhóm",
+  "anyoneWithThisKeyCanAsk": "Ai có khoá này đều xin vào nhóm được; chủ nhóm duyệt rồi họ mới đọc và gửi tin. Chỉ gửi cho người bạn tin.",
+  "anyoneWhoScansThisCodeCan": "Ai quét mã này đều theo dõi được kênh. Chỉ bạn được đăng bài.",
+  "anyoneWhoScansThisCodeCan2": "Ai quét mã này đều theo dõi được kênh. Chỉ chủ kênh được đăng bài.",
+  "about": "Giới thiệu",
+  "settings": "Cài đặt",
+  "privateMessagingOverNostr": "Nhắn tin riêng tư qua Nostr",
+  "version100": "Phiên bản 1.0.0",
+  "aboutHaha": "VỀ HAHA",
+  "messagingOverTheInternet": "Nhắn tin qua Internet",
+  "messagesGoThroughTheNostrNetwork": "Gửi tin qua mạng Nostr trên Internet. Không cần máy chủ riêng, không dùng Bluetooth.",
+  "privateGroupChats": "Nhóm chat riêng tư",
+  "createGroupsInviteFriendsWithThe": "Tạo nhóm và thêm bạn bè, hoặc chia sẻ khoá nhóm: chủ nhóm duyệt người xin vào. Tin nhóm được mã hoá.",
+  "endToEndEncryption": "Mã hoá đầu cuối",
+  "privateMessagesAreEncryptedOnlyYou": "Tin nhắn riêng được mã hoá, chỉ bạn và người nhận đọc được.",
+  "noTracking": "Không theo dõi",
+  "noAccountNoPhoneNumberNo": "Không tài khoản, không số điện thoại, không thu thập dữ liệu.",
+  "howToUse": "CÁCH DÙNG",
+  "tapThePenButtonToWrite": "Chạm nút bút để nhắn tin mới",
+  "tapThePersonIconToSee": "Chạm biểu tượng người để xem khoá của bạn",
+  "tapTheRedToResendA": "Chạm dấu ! đỏ để gửi lại tin nhắn bị lỗi",
+  "tapTheLogo3TimesTo": "Chạm logo 3 lần để xoá toàn bộ dữ liệu",
+  "switchBackToHaha": "Đổi lại thành Haha?",
+  "switchTo": "Đổi thành {label}?",
+  "@switchTo": {
+    "placeholders": {
+      "label": {
+        "type": "Object"
+      }
+    }
+  },
+  "onTheHomeScreenHahaWill": "Trên màn hình chính, Haha sẽ hiện là \"{label}\" với biểu tượng này. Biểu tượng cũ có thể biến mất khỏi màn hình chính: tìm \"{label2}\" trong danh sách ứng dụng rồi kéo ra màn hình chính.",
+  "@onTheHomeScreenHahaWill": {
+    "placeholders": {
+      "label": {
+        "type": "Object"
+      },
+      "label2": {
+        "type": "Object"
+      }
+    }
+  },
+  "switchText": "Đổi",
+  "switchedTo": "Đã đổi thành {label}",
+  "@switchedTo": {
+    "placeholders": {
+      "label": {
+        "type": "Object"
+      }
+    }
+  },
+  "couldNotChangeTheIconTry": "Không đổi được biểu tượng. Thử lại sau.",
+  "changeHahaSNameAndIcon": "Đổi tên và biểu tượng của Haha trên màn hình chính, để người nhìn lướt qua điện thoại không biết đây là ứng dụng nhắn tin. Bên trong vẫn là Haha.",
+  "shownOnTheHomeScreenAs": "Hiện trên màn hình chính là",
+  "notificationsAndAndroidSettingsAppsStill": "Thông báo và mục Ứng dụng trong Cài đặt của Android vẫn ghi \"Haha\". Xoá toàn bộ dữ liệu sẽ đưa biểu tượng về Haha.",
+  "appIcon": "Biểu tượng ứng dụng",
+  "youWillGetMessagesFilesAnd2": "Bạn sẽ nhận lại tin nhắn, file và lời mời của người này. Tin họ gửi lúc bị chặn không quay lại.",
+  "unblocked": "Đã bỏ chặn {displayName}",
+  "@unblocked": {
+    "placeholders": {
+      "displayName": {
+        "type": "Object"
+      }
+    }
+  },
+  "keyBlocked": "Đã chặn khoá này",
+  "hahaIgnoresEveryMessageFileFriend": "Haha bỏ qua mọi tin nhắn, file, lời mời kết bạn và lời mời vào nhóm của người bị chặn, không báo cho họ biết. Chặn vẫn giữ khi bạn xoá đoạn chat.",
+  "blockAKey": "Chặn một khoá",
+  "blocked2": "ĐÃ CHẶN ({peopleLength})",
+  "@blocked2": {
+    "placeholders": {
+      "peopleLength": {
+        "type": "Object"
+      }
+    }
+  },
+  "nobodyBlocked": "Chưa chặn ai.",
+  "thisIsNotANostrPublic": "Đây không phải khoá công khai Nostr (npub…)",
+  "thisIsYourOwnKey": "Đây là khoá của chính bạn",
+  "blockedUsers": "Người dùng đã chặn",
+  "relaysInUse": "Relay đang dùng",
+  "connectedToRelays": "Đang kết nối {connectedCount}/{relaysLength} relay",
+  "@connectedToRelays": {
+    "placeholders": {
+      "connectedCount": {
+        "type": "Object"
+      },
+      "relaysLength": {
+        "type": "Object"
+      }
+    }
+  },
+  "lookingForNewRelays": "Đang tìm relay mới…",
+  "updatesItselfEveryWeek": "Tự cập nhật mỗi tuần",
+  "builtInRelays": "Relay có sẵn ({builtInLength})",
+  "@builtInRelays": {
+    "placeholders": {
+      "builtInLength": {
+        "type": "Object"
+      }
+    }
+  },
+  "noRelays": "Không có relay nào",
+  "yourRelays": "Relay bạn thêm ({mineLength}/{maxUserRelays})",
+  "@yourRelays": {
+    "placeholders": {
+      "mineLength": {
+        "type": "Object"
+      },
+      "maxUserRelays": {
+        "type": "Object"
+      }
+    }
+  },
+  "foundRelays": "Relay tự tìm ({foundLength})",
+  "@foundRelays": {
+    "placeholders": {
+      "foundLength": {
+        "type": "Object"
+      }
+    }
+  },
+  "lookingForFastRelaysOnNostr": "Đang tìm relay nhanh từ nostr.watch…",
+  "noRelayFasterThan1000Ms": "Chưa tìm được relay nào nhanh hơn 1000 ms",
+  "hahaAlwaysUsesIts5Built": "Haha luôn dùng 5 relay có sẵn để mọi người dùng Haha gặp được nhau, và mỗi tuần tự tìm thêm relay có thời gian phản hồi dưới 1000 ms từ nostr.watch. Bạn tự thêm được tối đa 10 relay của mình (ví dụ relay riêng); relay bạn thêm luôn được dùng và được ghi vào danh sách hộp thư để người khác gửi tin cho bạn tới đó. Haha kết nối ít nhất 5, nhiều nhất 20 relay.",
+  "theTorNetworkIsOnlyUsed": "Mạng Tor chỉ dùng cho kết nối tới relay (tin nhắn, nhóm, kênh). File đi thẳng giữa hai máy (đã mã hoá đầu cuối) nên máy bên kia thấy địa chỉ IP của bạn; Haha hỏi trước mỗi lần gửi hoặc nhận file.",
+  "directConnectionToRelays": "Kết nối thẳng tới relay",
+  "throughTheTorNetworkRelaysCannot": "Qua mạng Tor: relay không thấy địa chỉ IP của bạn",
+  "connectingToTheTorNetworkThe2": "Đang kết nối mạng Tor… Lần đầu có thể mất vài phút",
+  "cannotReachTheTorNetworkYet": "Chưa kết nối được mạng Tor, Haha đang thử lại",
+  "throughTheTorNetwork": "Qua mạng Tor",
+  "neverUpdated": "Chưa cập nhật lần nào",
+  "lastTime": "Lần gần nhất: {last}",
+  "@lastTime": {
+    "placeholders": {
+      "last": {
+        "type": "Object"
+      }
+    }
+  },
+  "nextTime": "Lần sau: {next}",
+  "@nextTime": {
+    "placeholders": {
+      "next": {
+        "type": "Object"
+      }
+    }
+  },
+  "lastTimeNostrWatchCouldNot": "Lần trước không lấy được dữ liệu nostr.watch, đã dùng relay dự phòng",
+  "relayAdded": "Đã thêm relay {host}",
+  "@relayAdded": {
+    "placeholders": {
+      "host": {
+        "type": "Object"
+      }
+    }
+  },
+  "relayRemoved": "Đã bỏ relay {host}",
+  "@relayRemoved": {
+    "placeholders": {
+      "host": {
+        "type": "Object"
+      }
+    }
+  },
+  "couldNotRemoveTheRelayTry": "Không bỏ được relay. Thử lại sau.",
+  "removeRelay": "Bỏ relay {host}",
+  "@removeRelay": {
+    "placeholders": {
+      "host": {
+        "type": "Object"
+      }
+    }
+  },
+  "relaysAddedAlready": "Đã đủ {maxUserRelays} relay",
+  "@relaysAddedAlready": {
+    "placeholders": {
+      "maxUserRelays": {
+        "type": "Object"
+      }
+    }
+  },
+  "addRelay": "Thêm relay",
+  "removeARelayToAddAnother": "Bỏ bớt một relay để thêm relay khác",
+  "connected": "Đã kết nối",
+  "connecting2": "Đang kết nối",
+  "notConnected": "Chưa kết nối được",
+  "backup": "Dự phòng",
+  "appearance": "GIAO DIỆN",
+  "system": "Hệ thống",
+  "light": "Sáng",
+  "dark": "Tối",
+  "language": "NGÔN NGỮ",
+  "appLanguage": "Ngôn ngữ ứng dụng",
+  "options": "TUỲ CHỌN",
+  "keepTheRelayConnectionWhenThe": "Giữ kết nối relay khi đóng ứng dụng",
+  "hideMessageContentOnTheLock": "Ẩn nội dung tin nhắn trên màn hình khoá",
+  "torNetwork": "Mạng Tor",
+  "messagesGoThroughTorToHide": "Tin nhắn đi qua Tor để ẩn địa chỉ IP. Gửi file thẳng thì hỏi trước",
+  "disguiseAsNotepadWeatherCalendarOr": "Nguỵ trang thành Notepad, Weather, Calendar hoặc Recorder",
+  "showingAsOnTheHomeScreen": "Đang hiện là {label} trên màn hình chính",
+  "@showingAsOnTheHomeScreen": {
+    "placeholders": {
+      "label": {
+        "type": "Object"
+      }
+    }
+  },
+  "nobodyBlockedBlockAKeyTo": "Chưa chặn ai. Chặn một khoá để không nhận tin của họ",
+  "notReceivingMessagesFilesAndInvites": "Không nhận tin, file và lời mời của {count} người",
+  "@notReceivingMessagesFilesAndInvites": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "appPermissions": "Quyền của ứng dụng",
+  "checkTheNotificationAndBackgroundPermissions": "Kiểm tra lại quyền thông báo và chạy nền",
+  "status": "TRẠNG THÁI",
+  "hahaPicksThemEveryWeekYou": "Haha tự chọn mỗi tuần, bạn thêm được relay riêng",
+  "deleteAllData2": "Xoá toàn bộ dữ liệu",
+  "sameAsTappingTheLogo3": "Giống chạm logo 3 lần. Không thể hoàn tác.",
+  "connectingToTheTorNetwork": "Đang kết nối mạng Tor…",
+  "theFirstTimeCanTakeA": "Lần đầu có thể mất vài phút",
+  "cannotReachTheTorNetwork": "Chưa kết nối được mạng Tor",
+  "hahaWillTryAgainByItself": "Haha sẽ tự thử lại. Kiểm tra Wi-Fi hoặc dữ liệu di động",
+  "torIsHidingYourIpAddress": "Tor đang ẩn địa chỉ IP của bạn",
+  "receivingMessagesOverTheNostrNetwork": "Đang nhận tin nhắn qua mạng Nostr",
+  "connectingToTheNostrNetworkThrough": "Đang kết nối tới mạng Nostr qua Tor",
+  "connectingToTheNostrNetwork": "Đang kết nối tới mạng Nostr",
+  "disconnected": "Mất kết nối",
+  "checkWiFiOrMobileData": "Kiểm tra Wi-Fi hoặc dữ liệu di động",
+  "yourSecretKeyYourIdentityAll": "Khoá bí mật (danh tính của bạn), tất cả đoạn chat, nhóm, kênh, các file đã lưu trong Download/Haha và mọi cài đặt trên điện thoại này sẽ bị xoá. Haha trở về như mới cài đặt. Không thể hoàn tác.",
+  "torIsReady": "Tor đã sẵn sàng",
+  "connectingToTheTorNetwork2": "Đang kết nối mạng Tor",
+  "waitingForTor": "Đang chờ Tor",
+  "openSourcePrivateDecentralized": "Mã nguồn mở  ·  Riêng tư  ·  Phi tập trung",
+  "removeThisRelay": "Bỏ relay này?",
+  "hahaWillDisconnectFromAndRemove": "Haha sẽ ngắt kết nối tới {host} và bỏ relay này khỏi danh sách hộp thư của bạn. Tin nhắn vẫn đi qua các relay khác.",
+  "@hahaWillDisconnectFromAndRemove": {
+    "placeholders": {
+      "host": {
+        "type": "Object"
+      }
+    }
+  },
+  "removeRelay2": "Bỏ relay",
+  "couldNotCheckTheRelayTry": "Không kiểm tra được relay. Thử lại sau.",
+  "couldNotAddTheRelayTry": "Không thêm được relay. Thử lại sau.",
+  "thisRelayDoesNotAcceptMessages": "Relay này không nhận tin của người chưa đăng nhập (relay riêng, trả phí hoặc chỉ cho thành viên). Chỉ thêm khi relay cho phép khoá của bạn, nếu không tin nhắn sẽ không đi qua relay này.",
+  "checkingTheRelay": "Đang kiểm tra relay…",
+  "typeTheAddressInAnyForm": "Gõ địa chỉ dạng nào cũng được (relay.example.com, wss://…, ws://10.0.2.2:7000…). Haha thử kết nối và gửi một tin tạm trước, chỉ thêm relay kết nối được. Relay bạn thêm luôn được dùng và được ghi vào danh sách hộp thư, để người khác gửi tin cho bạn tới đó.",
+  "addAnyway": "Vẫn thêm",
+  "checkAndAdd": "Kiểm tra và thêm",
+  "theFileChangedWhileItWas": "File thay đổi trong lúc mã hoá",
+  "theEncryptedFileWasCutShort": "Khối mã hoá bị cắt cụt",
+  "theEncryptedFileIsDamagedOr": "Khối mã hoá bị hỏng hoặc sai khoá",
+  "theEncryptedFileIsTooShort": "Khối mã hoá quá ngắn",
+  "notAHahaFile": "Không phải file Haha",
+  "unsupportedFileVersion": "Phiên bản file không hỗ trợ: {magicLength}",
+  "@unsupportedFileVersion": {
+    "placeholders": {
+      "magicLength": {
+        "type": "Object"
+      }
+    }
+  },
+  "invalidChunkSize": "Cỡ đoạn không hợp lệ: {chunkSize}",
+  "@invalidChunkSize": {
+    "placeholders": {
+      "chunkSize": {
+        "type": "Object"
+      }
+    }
+  },
+  "attachment": "File đính kèm",
+  "file2": "File: {fileName}",
+  "@file2": {
+    "placeholders": {
+      "fileName": {
+        "type": "Object"
+      }
+    }
+  },
+  "signalTooLong": "Tín hiệu quá dài",
+  "thisIsYourOwnKey2": "Đây là khoá của chính mình",
+  "emptyMessage": "Tin nhắn trống",
+  "messageTooLong": "Tin nhắn quá dài",
+  "theFileIsNotReadyTo": "File chưa sẵn sàng để gửi",
+  "fileInformationTooLong": "Thông tin file quá dài",
+  "theProxySentUnexpectedDataBefore": "Proxy gửi dữ liệu lạ trước TLS",
+  "tlsHandshakeTimedOut": "Hết thời gian bắt tay TLS",
+  "invalidAddress": "Địa chỉ không hợp lệ",
+  "hostNameTooLong": "Tên máy quá dài",
+  "invalidCircuitIsolationKey": "Khoá tách mạch không hợp lệ",
+  "proxyTimedOut": "Hết thời gian chờ proxy",
+  "theProxyIsNotSocks5": "Proxy không phải SOCKS5",
+  "theProxyRefusedTheLoginMethod": "Proxy từ chối cách đăng nhập",
+  "theProxyWantsAPassword": "Proxy đòi mật khẩu",
+  "theProxyRefusedTheLogin": "Proxy từ chối đăng nhập",
+  "theProxyChoseAnUnsupportedLogin": "Proxy chọn cách đăng nhập không hỗ trợ",
+  "badSocks5Reply": "Trả lời SOCKS5 sai",
+  "generalProxyError": "Lỗi chung của proxy",
+  "theProxyDoesNotAllowThe": "Proxy không cho phép kết nối",
+  "networkUnreachable": "Mạng không tới được",
+  "hostUnreachable": "Máy chủ không tới được",
+  "connectionRefusedByTheHost": "Máy chủ từ chối kết nối",
+  "connectionThroughTorTimedOut": "Hết thời gian kết nối qua Tor",
+  "theProxyDoesNotSupportThe": "Proxy không hỗ trợ lệnh",
+  "theProxyDoesNotSupportThe2": "Proxy không hỗ trợ kiểu địa chỉ",
+  "theProxyReturnedError": "Proxy trả lỗi {code}",
+  "@theProxyReturnedError": {
+    "placeholders": {
+      "code": {
+        "type": "Object"
+      }
+    }
+  },
+  "proxyConnectionError": "Lỗi kết nối proxy: {error}",
+  "@proxyConnectionError": {
+    "placeholders": {
+      "error": {
+        "type": "Object"
+      }
+    }
+  },
+  "theProxyClosedTheConnection": "Proxy đóng kết nối",
+  "nostrwatchexceptionNostrWatchDidNotAnswer": "NostrWatchException: nostr.watch không trả lời",
+  "enterARelayAddress": "Hãy nhập địa chỉ relay.",
+  "theRelayAddressIsTooLong": "Địa chỉ relay quá dài.",
+  "theRelayAddressMustStartWith": "Địa chỉ relay phải bắt đầu bằng wss://, ws://, https:// hoặc http://.",
+  "invalidRelayAddressExampleWssRelay": "Địa chỉ relay không hợp lệ. Ví dụ: wss://relay.example.com hoặc ws://10.0.2.2:7000",
+  "thisRelayIsAlreadyBuiltInto": "Relay này đã có sẵn trong Haha.",
+  "youAlreadyAddedThisRelay": "Bạn đã thêm relay này rồi.",
+  "youCanAddAtMostRelays": "Chỉ thêm được tối đa {maxUserRelays} relay.",
+  "@youCanAddAtMostRelays": {
+    "placeholders": {
+      "maxUserRelays": {
+        "type": "Object"
+      }
+    }
+  },
+  "groupNotFound": "Không tìm thấy nhóm này",
+  "aGroupHasAtMostMembers": "Nhóm tối đa {maxGroupMembers} thành viên",
+  "@aGroupHasAtMostMembers": {
+    "placeholders": {
+      "maxGroupMembers": {
+        "type": "Object"
+      }
+    }
+  },
+  "giveTheChannelAName": "Hãy đặt tên kênh",
+  "invalidChannelCode": "Mã kênh không hợp lệ",
+  "thisIsYourOwnPublicKey2": "Đây là khoá công khai của chính bạn, không phải mã kênh",
+  "channel": "Kênh",
+  "notAChannel": "Không phải kênh",
+  "giveTheGroupAName": "Hãy đặt tên nhóm",
+  "theGroupKeyDoesNotMatch": "Khoá nhóm không khớp",
+  "notAGroup": "Không phải nhóm",
+  "groupOrChannelNotFound": "Không tìm thấy nhóm hoặc kênh này",
+  "aMember": "Một thành viên",
+  "aMember2": "một thành viên",
+  "you2": "bạn",
+  "youCreatedTheGroup": "Bạn đã tạo nhóm",
+  "youJoinedTheGroupWithThe": "Bạn đã tham gia nhóm bằng khoá nhóm",
+  "addedYouToTheGroup": "{actor} đã thêm bạn vào nhóm",
+  "@addedYouToTheGroup": {
+    "placeholders": {
+      "actor": {
+        "type": "Object"
+      }
+    }
+  },
+  "joinedTheGroup": "{actor} đã tham gia nhóm",
+  "@joinedTheGroup": {
+    "placeholders": {
+      "actor": {
+        "type": "Object"
+      }
+    }
+  },
+  "leftTheGroup": "{actor} đã rời nhóm",
+  "@leftTheGroup": {
+    "placeholders": {
+      "actor": {
+        "type": "Object"
+      }
+    }
+  },
+  "andOthers": "{join} và {namesLength} người khác",
+  "@andOthers": {
+    "placeholders": {
+      "join": {
+        "type": "Object"
+      },
+      "namesLength": {
+        "type": "int"
+      }
+    }
+  },
+  "added": "{actor} đã thêm {shown}",
+  "@added": {
+    "placeholders": {
+      "actor": {
+        "type": "Object"
+      },
+      "shown": {
+        "type": "Object"
+      }
+    }
+  },
+  "youCreatedTheChannelOnlyYou": "Bạn đã tạo kênh · chỉ bạn được đăng bài",
+  "youAreFollowingThisChannel": "Bạn đang theo dõi kênh này",
+  "couldNotOpenTheFilePicker": "Không mở được trình chọn file.",
+  "onlyFriendsCanSendEachOther3": "Chỉ bạn bè mới gửi file cho nhau được. Hãy kết bạn trước.",
+  "invalidReceiver": "Người nhận không hợp lệ.",
+  "theOriginalFileIsGoneCancel": "Không còn file gốc để gửi lại. Hãy huỷ tin này và chọn lại file.",
+  "noIdentityYet": "Chưa có danh tính.",
+  "thisFileWasSentThroughThe": "File này được gửi qua dịch vụ lưu file cũ, Haha không còn tải được.",
+  "thisFileIsBeingSaved": "File này đang được lưu.",
+  "messageNotFound": "Không tìm thấy tin nhắn.",
+  "theFileHasNotFinishedDownloading": "File chưa tải xong.",
+  "theFileWasRemovedFromThe": "File đã bị xoá khỏi bộ nhớ đệm, Haha sẽ nhận lại khi máy người gửi mở Haha.",
+  "thisPhoneNoLongerHasA": "Máy không còn giữ bản sao của file này.",
+  "couldNotWriteToThePhone": "Không ghi được vào bộ nhớ máy. Kiểm tra dung lượng trống.",
+  "couldNotDecryptTheFileIt": "Không giải mã được file: file bị hỏng hoặc không phải gửi cho bạn.",
+  "noIdentityToSendMessagesYet": "Chưa có danh tính để gửi tin nhắn",
+  "youHaveANewMessage": "Bạn có tin nhắn mới",
+  "theTorNetworkIsNotReady": "Mạng Tor chưa sẵn sàng. Thử lại sau.",
+  "noIdentityToUseGroupsAnd": "Chưa có danh tính để dùng nhóm và kênh",
+  "youWillAlsoNoLongerBe": "Hai bạn cũng không còn là bạn bè. ",
+  "languageVietnamese": "Tiếng Việt",
+  "languageEnglish": "English",
+  "qrAddFriend": "Kết bạn",
+  "qrAcceptFriend": "Đồng ý kết bạn",
+  "qrAddFriendQuestion": "Kết bạn với {name}? Haha sẽ gửi lời mời kết bạn và báo cho {name2} biết bạn đã xác nhận khoá của họ. Khi họ đồng ý, hai bạn gửi file thẳng cho nhau được.",
+  "@qrAddFriendQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      },
+      "name2": {
+        "type": "Object"
+      }
+    }
+  },
+  "qrAcceptFriendQuestion": "{name} đã mời bạn kết bạn. Đồng ý để hai bạn gửi file thẳng cho nhau?",
+  "@qrAcceptFriendQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "qrAlreadyFriends": "Bạn và {name} đã là bạn bè.",
+  "@qrAlreadyFriends": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "qrRequestPending": "Bạn đã gửi lời mời kết bạn, đang chờ {name} đồng ý.",
+  "@qrRequestPending": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "qrAddFriendFailed": "Không gửi được lời mời kết bạn. Vui lòng thử lại.",
+  "groupNotMember": "Bạn chưa được chủ nhóm duyệt vào nhóm này",
+  "groupOwnerOnly": "Chỉ chủ nhóm được làm việc này",
+  "groupCannotRemoveSelf": "Chủ nhóm không tự xoá mình khỏi nhóm được",
+  "lineRequestedMe": "Bạn đã gửi yêu cầu tham gia, đang chờ chủ nhóm duyệt",
+  "lineRequest": "{actor} xin tham gia nhóm",
+  "@lineRequest": {
+    "placeholders": {
+      "actor": {
+        "type": "Object"
+      }
+    }
+  },
+  "lineApprovedMe": "{actor} đã duyệt bạn vào nhóm",
+  "@lineApprovedMe": {
+    "placeholders": {
+      "actor": {
+        "type": "Object"
+      }
+    }
+  },
+  "lineDeclinedMe": "{actor} đã từ chối yêu cầu tham gia của bạn",
+  "@lineDeclinedMe": {
+    "placeholders": {
+      "actor": {
+        "type": "Object"
+      }
+    }
+  },
+  "lineRemovedMe": "{actor} đã xoá bạn khỏi nhóm",
+  "@lineRemovedMe": {
+    "placeholders": {
+      "actor": {
+        "type": "Object"
+      }
+    }
+  },
+  "lineRemoved": "{actor} đã xoá {shown} khỏi nhóm",
+  "@lineRemoved": {
+    "placeholders": {
+      "actor": {
+        "type": "Object"
+      },
+      "shown": {
+        "type": "Object"
+      }
+    }
+  },
+  "lineRekey": "{actor} đã đổi khoá nhóm",
+  "@lineRekey": {
+    "placeholders": {
+      "actor": {
+        "type": "Object"
+      }
+    }
+  },
+  "lineRekeyMe": "Bạn đã đổi khoá nhóm",
+  "lineDissolvedMe": "Bạn đã xoá nhóm",
+  "lineDissolved": "{actor} đã xoá nhóm",
+  "@lineDissolved": {
+    "placeholders": {
+      "actor": {
+        "type": "String"
+      }
+    }
+  },
+  "roomDissolvedSubtitle": "Nhóm riêng tư · đã bị xoá",
+  "roomDissolvedBanner": "Nhóm này đã bị xoá. Tin nhắn cũ vẫn ở trên máy, không ai gửi được nữa.",
+  "deleteGroupForEveryone": "Xoá nhóm với mọi người",
+  "deleteGroupForEveryoneSubtitle": "Tin nhắn vẫn ở trên máy của từng người",
+  "deleteGroupQuestion": "Xoá nhóm với mọi người?",
+  "deleteGroupMessage": "Không ai gửi tin vào nhóm được nữa. Haha yêu cầu các relay xoá dữ liệu của nhóm; tin nhắn vẫn ở trên máy của từng thành viên. Không hoàn tác được.",
+  "groupDeleted": "Đã xoá nhóm",
+  "theOwner": "Chủ nhóm",
+  "roomPendingBanner": "Đang chờ chủ nhóm duyệt. Bạn chưa xem hay gửi được tin nhắn trong nhóm này.",
+  "roomDeclinedBanner": "Chủ nhóm đã từ chối yêu cầu tham gia. Bạn có thể xoá nhóm này khỏi máy.",
+  "roomRemovedBanner": "Bạn đã bị xoá khỏi nhóm này. Tin nhắn cũ vẫn ở trên máy, bạn không gửi được nữa.",
+  "roomRequestsBanner": "{count} người xin tham gia nhóm · Chạm để duyệt",
+  "@roomRequestsBanner": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomJoinRequests": "Yêu cầu tham gia · {count}",
+  "@roomJoinRequests": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomApprove": "Duyệt",
+  "roomDecline": "Từ chối",
+  "roomRemoveMember": "Xoá khỏi nhóm",
+  "roomRemoveMemberQuestion": "Xoá {name} khỏi nhóm?",
+  "@roomRemoveMemberQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "roomRemoveMemberMessage": "Nhóm sẽ có khoá mới, gửi riêng cho các thành viên còn lại. {name} không đọc được tin nhắn mới nữa.",
+  "@roomRemoveMemberMessage": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "roomRotateKey": "Đổi khoá nhóm",
+  "roomRotateKeySubtitle": "Tạo khoá mới và gửi riêng cho mọi thành viên · Khoá {epoch}",
+  "@roomRotateKeySubtitle": {
+    "placeholders": {
+      "epoch": {
+        "type": "Object"
+      }
+    }
+  },
+  "roomRotateKeyQuestion": "Đổi khoá nhóm?",
+  "roomRotateKeyMessage": "Haha tạo khoá nhóm mới và gửi riêng cho từng thành viên. Khoá cũ và mã QR cũ không vào nhóm được nữa. Haha cũng tự đổi khoá mỗi 24 giờ.",
+  "roomKeyChanged": "Đã đổi khoá nhóm",
+  "roomMemberRemoved": "Đã xoá {name} khỏi nhóm",
+  "@roomMemberRemoved": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "roomRequestApproved": "Đã duyệt {name} vào nhóm",
+  "@roomRequestApproved": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "roomRequestDeclined": "Đã từ chối {name}",
+  "@roomRequestDeclined": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "roomActionFailed": "Không thực hiện được. Vui lòng thử lại.",
+  "joinRequestSent": "Đã gửi yêu cầu tham gia. Chủ nhóm duyệt xong bạn mới xem và gửi tin được.",
+  "roomPendingSubtitle": "Nhóm riêng tư · đang chờ duyệt",
+  "roomDeclinedSubtitle": "Nhóm riêng tư · bị từ chối",
+  "roomRemovedSubtitle": "Nhóm riêng tư · đã bị xoá khỏi nhóm",
+  "deleteGroupFromPhone": "Xoá nhóm khỏi máy",
+  "mediaPlayVideo": "Phát video",
+  "mediaPlayAudio": "Phát âm thanh",
+  "mediaPlay": "Phát",
+  "mediaPause": "Tạm dừng",
+  "mediaPreparing": "Đang giải mã {percent}%",
+  "@mediaPreparing": {
+    "placeholders": {
+      "percent": {
+        "type": "Object"
+      }
+    }
+  },
+  "mediaNotReady": "File chưa sẵn sàng để phát.",
+  "mediaCannotPlay": "Không phát được file này.",
+  "noRouteWhy": "Vì sao chưa nối thẳng được?",
+  "noRouteTitle": "Chưa nối thẳng được",
+  "noRouteBody": "Haha chỉ gửi file thẳng giữa hai máy, không qua máy chủ trung gian nào giữ hay chuyển dữ liệu. Lần này cả hai mạng đều chặn kết nối đi vào (NAT đối xứng hoặc NAT của nhà mạng), nên chưa có đường thẳng.\n\nHaha tự thử lại khi mạng đổi và mỗi 5 phút. Bạn có thể giúp bằng cách: dùng Wi-Fi khác hoặc dữ liệu di động, bật IPv6 trên router, bật UPnP trên router nhà, hoặc để hai máy dùng cùng một mạng Wi-Fi.",
+  "replyMissing": "Tin nhắn gốc không còn trên máy",
+  "actionReply": "Trả lời",
+  "replyingTo": "Đang trả lời {name}",
+  "@replyingTo": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "cancelReply": "Huỷ trả lời",
+  "reactionsLabel": "{emoji} {count}",
+  "@reactionsLabel": {
+    "placeholders": {
+      "emoji": {
+        "type": "Object"
+      },
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "reactWith": "Thả cảm xúc {emoji}",
+  "@reactWith": {
+    "placeholders": {
+      "emoji": {
+        "type": "Object"
+      }
+    }
+  },
+  "lockBiometricReason": "Mở khoá Haha",
+  "lockWrongPin": "Sai mã PIN. Thử lại.",
+  "lockTooManyTries": "Sai quá nhiều lần. Thử lại sau {seconds} giây.",
+  "@lockTooManyTries": {
+    "placeholders": {
+      "seconds": {
+        "type": "Object"
+      }
+    }
+  },
+  "lockEnterPin": "Nhập mã PIN của Haha",
+  "lockUseBiometric": "Mở bằng vân tay hoặc khuôn mặt",
+  "lockDigitsEntered": "Đã nhập {count} trên 6 số",
+  "@lockDigitsEntered": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "lockDelete": "Xoá số",
+  "lockPinsDiffer": "Hai lần nhập không giống nhau. Chọn lại mã PIN.",
+  "lockSetPinTitle": "Mã PIN khoá ứng dụng",
+  "lockChoosePin": "Chọn mã PIN 6 số",
+  "lockRepeatPin": "Nhập lại mã PIN",
+  "lockConfirmTitle": "Xác nhận mã PIN",
+  "security": "BẢO MẬT",
+  "settingsAppLock": "Khoá ứng dụng",
+  "settingsAppLockSubtitle": "Hỏi mã PIN 6 số khi mở Haha và khi quay lại sau 30 giây",
+  "settingsChangePin": "Đổi mã PIN",
+  "settingsBiometric": "Mở khoá bằng vân tay / khuôn mặt",
+  "settingsBiometricSubtitle": "Vẫn dùng được mã PIN",
+  "settingsBiometricMissing": "Máy chưa cài vân tay hoặc khuôn mặt",
+  "settingsScreenshotBlock": "Chặn chụp màn hình",
+  "settingsScreenshotBlockSubtitle": "Không chụp hay quay màn hình Haha được, ẩn nội dung trong danh sách ứng dụng gần đây",
+  "lockOn": "Đã bật khoá ứng dụng",
+  "lockOff": "Đã tắt khoá ứng dụng",
+  "pinChanged": "Đã đổi mã PIN",
+  "latencyNone": "không phản hồi",
+  "latencyMs": "{ms} ms",
+  "@latencyMs": {
+    "placeholders": {
+      "ms": {
+        "type": "Object"
+      }
+    }
+  },
+  "notifMarkRead": "Đã đọc",
+  "notifReply": "Trả lời",
+  "notifReplyHint": "Nhắn tin...",
+  "nativeChannelMessages": "Tin nhắn",
+  "nativeChannelMessagesDescription": "Thông báo khi có tin nhắn mới",
+  "nativeChannelKeepAlive": "Chạy nền",
+  "nativeChannelKeepAliveDescription": "Giữ kết nối để nhận tin nhắn khi đóng ứng dụng",
+  "nativeKeepAlive": "Haha đang chạy nền để nhận tin nhắn",
+  "permissionStateOn": "{name}: đang bật",
+  "@permissionStateOn": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "permissionStateOff": "{name}: đang tắt",
+  "@permissionStateOff": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "fileMessageText": "File {fileName}, gửi thẳng qua Haha",
+  "@fileMessageText": {
+    "placeholders": {
+      "fileName": {
+        "type": "Object"
+      }
+    }
+  },
+  "colorTheme": "Màu giao diện",
+  "colorThemeHahaBlue": "Xanh Haha (mặc định)",
+  "colorThemeCustomSolid": "Màu đơn tự chọn",
+  "colorThemeCustomGradient": "Chuyển màu tự chọn",
+  "colorThemeIntro": "Chọn một màu đơn hoặc dải chuyển màu cho nút, liên kết, bong bóng tin nhắn của bạn và nền đoạn chat. Sáng / tối vẫn chọn ở Cài đặt.",
+  "colorThemeSolid": "Màu đơn",
+  "colorThemeGradient": "Chuyển màu",
+  "colorThemePreview": "Xem trước",
+  "colorThemePreviewIncoming": "Chào bạn! Màu mới thế nào?",
+  "colorThemePreviewOutgoing": "Đẹp lắm, mình thích!",
+  "colorThemePreviewButton": "Nút chính",
+  "colorThemePresets": "Mẫu có sẵn",
+  "colorThemeCustom": "Tự chọn",
+  "colorThemeColors": "Các màu",
+  "colorThemeColorN": "Màu {n}",
+  "@colorThemeColorN": {
+    "placeholders": {
+      "n": {
+        "type": "Object"
+      }
+    }
+  },
+  "colorThemeAddColor": "Thêm màu",
+  "colorThemeRemoveColor": "Bỏ màu {n}",
+  "@colorThemeRemoveColor": {
+    "placeholders": {
+      "n": {
+        "type": "Object"
+      }
+    }
+  },
+  "colorThemeDirection": "Hướng chuyển màu",
+  "gradientDiagonal": "Chéo xuống",
+  "gradientHorizontal": "Ngang",
+  "gradientVertical": "Dọc",
+  "gradientDiagonalUp": "Chéo lên",
+  "colorThemeReset": "Về màu mặc định",
+  "colorPickerTitle": "Chọn màu",
+  "colorPickerHue": "Sắc màu",
+  "colorPickerSaturation": "Độ đậm",
+  "colorPickerBrightness": "Độ sáng",
+  "colorPickerHex": "Mã màu (hex)",
+  "colorPickerHexInvalid": "Nhập 6 chữ số hex, ví dụ 2AABEE",
+  "colorPickerAdjusted": "Màu này quá sáng hoặc quá tối nên được chỉnh nhẹ để chữ trắng vẫn dễ đọc.",
+  "themeBlue": "Xanh dương",
+  "themeIndigo": "Chàm",
+  "themePurple": "Tím",
+  "themePink": "Hồng",
+  "themeRed": "Đỏ",
+  "themeOrange": "Cam",
+  "themeGreen": "Xanh lá",
+  "themeTeal": "Xanh mòng két",
+  "themeSlate": "Xám xanh",
+  "themeHahaSky": "Trời Haha",
+  "themeViolet": "Tím violet",
+  "themeSunset": "Hoàng hôn",
+  "themeForest": "Rừng xanh",
+  "themeBerry": "Quả mọng",
+  "themeAurora": "Cực quang",
+  "themeOcean": "Đại dương",
+  "themeNight": "Màn đêm",
+  "colorThemeInUse": "Đang dùng: {name}",
+  "@colorThemeInUse": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "aboutPublicChannelsText": "Đăng tin cho mọi người theo dõi bằng mã kênh. Chỉ chủ kênh đăng được, tin không hết hạn.",
+  "aboutDirectFiles": "Gửi file thẳng",
+  "aboutDirectFilesText": "File mọi loại, mọi kích thước đi thẳng giữa máy của hai người bạn, không qua máy chủ nào.",
+  "tipHoldMessage": "Nhấn giữ tin nhắn để trả lời hoặc thả cảm xúc",
+  "lockTooManyTriesMinutes": "Sai quá nhiều lần. Thử lại sau {minutes} phút.",
+  "@lockTooManyTriesMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "Object"
+      }
+    }
+  }
+}

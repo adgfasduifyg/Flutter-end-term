@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Notification channels (shown in system Settings) -->
+    <string name="channel_messages_name">Tin nhắn</string>
+    <string name="channel_messages_description">Thông báo khi có tin nhắn mới</string>
+    <string name="channel_keep_alive_name">Chạy nền</string>
+    <string name="channel_keep_alive_description">Giữ kết nối để nhận tin nhắn khi đóng ứng dụng</string>
+
+    <!-- Persistent notification of KeepAliveService -->
+    <string name="keep_alive_text">Haha đang chạy nền để nhận tin nhắn</string>
+
+    <!-- Lock screen version of a message notification (content hidden) -->
+    <string name="notification_public_title">Haha</string>
+    <string name="notification_public_text">Bạn có tin nhắn mới</string>
+</resources>

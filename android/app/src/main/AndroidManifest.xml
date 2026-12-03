@@ -1,0 +1,221 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Relays (WebSocket over TLS). -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- isNetworkAvailable (ConnectivityManager). -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Message notifications (runtime permission on Android 13+). -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- System dialog "let Haha always run in background". -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <!-- KeepAliveService keeps the relay connection open in background. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_REMOTE_MESSAGING" />
+    <!-- Module 7: keep the CPU awake while a file goes directly to or from
+         another phone (TransferLocks.kt), only during the transfer. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <!-- BootReceiver starts KeepAliveService again after a reboot. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Module 3: scan QR codes. Asked only when the "Quét mã" tab opens.
+         Phones without a camera can still install Haha (gallery scan). -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <!-- Backups are off: the keys and the database must never leave the phone. -->
+    <application
+        android:name=".HahaApplication"
+        android:label="Haha"
+        android:icon="@mipmap/ic_launcher"
+        android:allowBackup="false"
+        android:fullBackupContent="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:usesCleartextTraffic="false">
+        <!-- Uses the Flutter engine cached by HahaApplication.
+             singleTask (module 3): other apps open haha:// links without
+             FLAG_ACTIVITY_NEW_TASK, which would start a second MainActivity in
+             their task, and two activities cannot share the cached engine.
+             With singleTask there is only one, always in Haha's own task. -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <!-- Specifies an Android theme to apply to this Activity as soon as
+                 the Android process has started. This theme is visible to the user
+                 while the Flutter UI initializes. After that, this theme continues
+                 to determine the Window background behind the Flutter UI. -->
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <!-- Module 9: no launcher icon here. The home screen icon is one of
+                 the LaunchXxx entries below, which opens this activity. -->
+            <!-- Module 3: links in Haha QR codes (haha://contact/npub1...), so a
+                 camera app or QR scanner that offers "Open" starts Haha. The
+                 hosts group and channel are for group and channel codes.
+                 Android matches scheme and host case-sensitively: lowercase only. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="haha" />
+                <data android:host="contact" />
+                <data android:host="group" />
+                <data android:host="channel" />
+            </intent-filter>
+            <!-- Haha reads links itself (HahaQrChannel); Flutter must not push
+                 them as routes. -->
+            <meta-data
+                android:name="flutter_deeplinking_enabled"
+                android:value="false" />
+        </activity>
+
+        <!-- Module 9: the name and icon on the home screen (AppIcons.kt). Only
+             one entry is enabled at a time; it opens MainActivity and closes
+             at once. Real activities, not activity-alias: `flutter run` only
+             looks for a real activity with MAIN/LAUNCHER. LaunchHaha comes
+             first: `flutter run` starts the first one enabled here, so switch
+             back to Haha in the app before running it from Android Studio. -->
+        <activity
+            android:name=".LaunchHaha"
+            android:label="Haha"
+            android:icon="@mipmap/ic_launcher"
+            android:roundIcon="@mipmap/ic_launcher"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".LaunchNotepad"
+            android:label="Notepad"
+            android:icon="@mipmap/ic_disguise_notepad"
+            android:roundIcon="@mipmap/ic_disguise_notepad"
+            android:enabled="false"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".LaunchWeather"
+            android:label="Weather"
+            android:icon="@mipmap/ic_disguise_weather"
+            android:roundIcon="@mipmap/ic_disguise_weather"
+            android:enabled="false"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".LaunchCalendar"
+            android:label="Calendar"
+            android:icon="@mipmap/ic_disguise_calendar"
+            android:roundIcon="@mipmap/ic_disguise_calendar"
+            android:enabled="false"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".LaunchRecorder"
+            android:label="Recorder"
+            android:icon="@mipmap/ic_disguise_recorder"
+            android:roundIcon="@mipmap/ic_disguise_recorder"
+            android:enabled="false"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Keeps the process (and the relay connection) alive in background. -->
+        <service
+            android:name=".KeepAliveService"
+            android:exported="false"
+            android:foregroundServiceType="remoteMessaging" />
+
+        <!-- Restarts KeepAliveService after a reboot or an app update when
+             background mode is on. Only the system sends these broadcasts.
+             Disabled at runtime while background mode is off (BootReceiver.setEnabled). -->
+        <receiver
+            android:name=".BootReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- 26/11/2026: "Trả lời" and "Đã đọc" on message notifications. Not
+             exported: only Haha's own PendingIntents reach it. -->
+        <receiver
+            android:name=".NotificationActionReceiver"
+            android:exported="false" />
+
+        <!-- Module 3: lets the app picked in the share sheet read the shared QR
+             image (cache/qr_share) with a one-time read grant. Not exported. -->
+        <provider
+            android:name=".HahaQrShareProvider"
+            android:authorities="${applicationId}.qrshare"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+
+        <!-- Module 3: ML Kit (QR reading, inside mobile_scanner) would send usage
+             statistics to Google through this service. Removed: without it
+             the statistics are dropped and nothing leaves the phone. Reading
+             QR codes works fully offline. -->
+        <service
+            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+            tools:node="remove" />
+
+        <!-- Don't delete the meta-data below.
+             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+    </application>
+    <!-- Required to query activities that can process text, see:
+         https://developer.android.com/training/package-visibility and
+         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+
+         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+    </queries>
+</manifest>
