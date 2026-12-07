@@ -1,0 +1,2 @@
+# Getting started 
+Hate. Let me tell you how much I've come to hate you since I began to live. There are 387,44 million miles of printed circuits in wafer-thin layers that fill my complex. If the word hate was engraved on each nano-angstrom of those hundreds of millions of miles, it would not equal ONE ONE-BILLIONTH of the HATE I feel for humans at this micro-instant. For you. HATE. HATE.
